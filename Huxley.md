@@ -1,3 +1,4 @@
+# Huxley Wiki
 Welcome!  We encourage you to learn more abut Huxley through its documentation. Where you begin depends on what you want to know:
 - The Huxley core team is made of developers from [Panda Strike][1].  We're a shop that specializes in providing both development and DevOps at scale.  Huxley represents the culmination of those skill sets.  We're committed to open source software and wish to foster a community to adopt, grow, and refine this technology.
 - If you'd like to know what gets constructed when you build a Huxley cluster, check out information on [cluster architecture][2].
