@@ -1,16 +1,27 @@
 ### [Home][1]
 
 ### Setup Guides
- - ### [Huxley API][]
- - ### [Huxley CLI][]
+ - [Huxley API][2]
+ - [Huxley CLI][3]
 
 ### Approach
- - ### [CAM Model][]
- - ### [Cluster Architecture][]
+ - [CAM Model][4]
+ - [Cluster Architecture][5]
+ - [Huxley Mixins][6]
+ - [Launch Descriptions][7]
 
 ### Troubleshooting
- - ### [SSH Keys][]
- - ### [AWS Console][]
+ - [AWS Console][8]
+ - [SSH Keys][9]
+
 
 
 [1]:https://github.com/pandastrike/huxley/wiki
+[2]:https://github.com/pandastrike/huxley/Huxley-API
+[3]:https://github.com/pandastrike/huxley/Huxley-CLI
+[4]:https://github.com/pandastrike/huxley/CAM-Model
+[5]:https://github.com/pandastrike/huxley/Cluster-Architecture
+[6]:https://github.com/pandastrike/huxley/Huxley-Mixins
+[7]:https://github.com/pandastrike/huxley/Launch-Descriptions
+[8]:https://github.com/pandastrike/huxley/AWS-Console
+[9]:https://github.com/pandastrike/huxley/SSH-Keys
