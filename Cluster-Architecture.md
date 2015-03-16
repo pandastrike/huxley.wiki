@@ -12,7 +12,7 @@ It's not enough to setup the public and private cluster domains.  You need to be
 ### The Hook Server
 The hook-server (short for git webhook) is the cluster-level git repository for your code.  This serves two purposes.
 
-- We use the repo to store a githook.  This is a deployment script that gets triggered when we `git push` to the hook-server.  A sophisticated, multi-container app may be deployed by a single git command.  Githooks are built and placed using the tool [panda-hook][2], since they are not normally transfered with git commands.
+- We use the repo to store a githook.  This is a deployment script that gets triggered when we `git push` to the hook-server.  This is combined with our flexible [Launch Description][2] concept to yield a deployment cascade capable of deploying your project while remaining unopinionated.  A sophisticated, multi-container app may be deployed by a single git command.  Githooks are built and placed on the hook server using the tool [panda-hook][3], since they are not normally transfered with git commands.
 
 - Services may pull from this repo when they deploy.  This is especially important for private repositories.  Services don't need special credentials, making them more interchangeable.  Your private repo is securely exposed to the whole cluster, but not the Internet.
 
@@ -21,8 +21,9 @@ The kick-server (short for sidekick) is your proxy on the cluster.  It's a a Nod
 
 In the current iteration, the kick-server is used by services to alter either public or private DNS records.  However, as the feature-set of Huxley clusters grow, the kick-server can accept requests for other actions.  
 
-Please see the [panda-kick project][3] to see the kick-server's codebase.
+Please see the [panda-kick project][4] to see the kick-server's codebase.
 
 [1]:https://github.com/pandastrike/huxley/wiki/CAM-Model
-[2]:https://github.com/pandastrike/panda-hook
-[3]:https://github.com/pandastrike/panda-kick
+[2]:https://github.com/pandastrike/huxley/wiki/Launch-Description
+[3]:https://github.com/pandastrike/panda-hook
+[4]:https://github.com/pandastrike/panda-kick
