@@ -1,3 +1,7 @@
+# Overview
+Huxley is more than the code in this repository.  It uses a library of several open-source components to accomplish its ends.  Huxley is designed to shield you from this complexity and provide you with one interface to get stuff done.  What follows is a description of the clusters Huxley builds for you.
+
+
 ### Installation
 The Huxley API server is easily installed.  You can run the server locally on your machine, in a Docker container, or on a cloud instance.  **You must make sure that you have OpenSSH installed.**
 
