@@ -1,4 +1,4 @@
-[Home][1]
+### [Home][1]
 
 ### Setup Guides
  - [Huxley API][]
