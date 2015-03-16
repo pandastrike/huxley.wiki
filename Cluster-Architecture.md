@@ -1,15 +1,13 @@
 # Anatomy of a Huxley Cluster
-Huxley is built around the [Cluster-Applicatioin-Microservice (CAM) model][1] for deployment and continuous integration.  This allows it to understand and gracefully manipulate your deployments running in the cloud.  panda-cluster's scope is the cluster-level component.  What follows is a description of what this library builds for you.
+Huxley is built around the [Cluster-Applicatioin-Microservice (CAM) model][1] for deployment and continuous integration.  This allows it to understand and gracefully manipulate your deployments running in the cloud.  What follows is a description of what Huxley builds for you at the cluster level.
 
 ## Clustering Docker Containers
-Huxley starts with the CloudFormation template of a CoreOS cluster as the base.  This template is a set of EC2 instances that is already an impressive platform, but panda-cluster takes it further.  We install the cluster in an AWS Virtual Private Cloud (VPC), which gives us a lot of power. Using the VPC, we establish SecurityGroups and a private Route53 hosted zone.  We can freely create hostnames that are either exposed to the public Internet or available only within the cluster.
+Huxley starts with the CloudFormation template of a CoreOS cluster.  This template is a set of EC2 instances that is already an impressive platform, but Huxley takes it further.  We install the cluster in an AWS Virtual Private Cloud (VPC), which gives us a lot of power. Using the VPC, we establish SecurityGroups and a private Route53 hosted zone.  We can freely create hostnames that are either exposed to the public Internet or available only within the cluster.
 
 You shouldn't think of this as cluster of 3 (or more) EC2 instances.  The above addressing allows us to setup a logical cluster of perhaps dozens of Docker containers.  And because we have both public and private cluster domains, you can securely create arbitrary network toplogies with your containers.  
 
 ## The Semi-Autonomous Cluster
-It's not enough to setup the public and private cluster domains.  You need to be able to efficiently deploy your code to the cluster and keep it updated.  Once you have your services established, you'll need to register them with the DNS server.  panda-cluster builds a cluster that has you covered.
-
-Each cluster comes equipped with servers that act as your agents within the cluster.
+It's not enough to setup the public and private cluster domains.  You need to be able to efficiently deploy your code to the cluster and keep it updated.  Huxley provides servers that come built into every cluster.  They act as your agents, automating tasks needed to maintain your deployment.  Together, they imbue the cluster with a self-sufficiency and near autonomy that will change how you think about DevOps. 
 
 ### The Hook Server
 The hook-server (short for git webhook) is the cluster-level git repository for your code.  This serves two purposes.
