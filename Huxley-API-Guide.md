@@ -1,5 +1,5 @@
 ### Installation
-The Huxley API server is easily installed.  You can run the server locally on your machine, in a Docker container, or on a cloud instance.  **You must make sure that your platform has openssh installed.**
+The Huxley API server is easily installed.  You can run the server locally on your machine, in a Docker container, or on a cloud instance.  **You must make sure that you have OpenSSH installed.**
 
 Now, install the API server and activate.
 ```shell
