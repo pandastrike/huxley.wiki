@@ -3,7 +3,9 @@
 > Warning: This is an experimental project under heavy development. It's awesome and becoming even more so, but it is a work in progress.
 
 
-Welcome!!  Huxley is a tool meant to manage the deployment of your application. It launches your app as a set of micro-services, allocating the needed resources from your Amazon Web Services account. With simple, human-readable configuration and just a few commands, your app is up and running. We've focused on providing both developers and operations professionals a graceful workflow. It is a tool that does the heavy lifting for you while staying out of your way. Huxley aims to be like a more powerful, personal Heroku.
+Welcome!!  Huxley is a tool meant to manage the deployment of your application. It launches your app as a set of micro-services, allocating the needed resources from your Amazon Web Services account. With simple, human-readable configuration and just a few commands, your app is up and running. 
+
+We've focused on providing both developers and operations professionals a graceful workflow. It is a tool that does the heavy lifting for you while staying out of your way. Huxley aims to be like a more powerful, personal Heroku.
 
 ### Huxley Core
 The Huxley core team are developers from [Panda Strike][1].  We're a shop that specializes in providing both development and DevOps at scale.  Huxley represents the culmination of those skill sets.  We're committed to open source software and wish to foster a community to adopt, grow, and refine this technology.
