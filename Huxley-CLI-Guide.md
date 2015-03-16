@@ -36,4 +36,6 @@ public_domain: acme.com
 ## Example Project
 The command-line tool is organized with respect to several resources.  To get the whole list of resources and commands available to the CLI, simply type `huxley` into the command-line.
 
-Please see [this example project][6] for an end-to-end walkthrough.
+Please see [this example project][1] for an end-to-end walkthrough.
+
+[1]:https://github.com/pandastrike/vanilla
