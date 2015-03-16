@@ -1,15 +1,8 @@
-# Huxley's Architecture
-Huxley is more than the code in this repository.  It uses a library of open-source components to accomplish its ends (see [cluster-architecture.md][2] for more on this).  Huxley is designed to shield you from this complexity and provide you with one interface to get stuff done.  That's the Huxley API, a server you launch that is equipped with a number of libraries.  It responds to HTTP requests and does what you ask.
-
-To hit the API with requests, we've created
-
-
 # Anatomy of a Huxley Cluster
-# Cluster Architecture
-Huxley is built around a Cluster-App-Microservice (CAM) model for deployment and continuous integration.  This allows it to understand and gracefully manipulate what you have running in your AWS account.  panda-cluster's scope is the cluster-level component.  What follows is a description of what this library builds for you.
+Huxley is built around the [Cluster-Applicatioin-Microservice (CAM) model][1] for deployment and continuous integration.  This allows it to understand and gracefully manipulate your deployments running in the cloud.  panda-cluster's scope is the cluster-level component.  What follows is a description of what this library builds for you.
 
 ## Clustering Docker Containers
-panda-cluster starts with the CloudFormation template of a CoreOS cluster.  This template is a set of EC2 instances that is already an impressive platform, but panda-cluster takes it further.  We install the cluster in an AWS Virtual Private Cloud (VPC), which gives us a lot of power. Using the VPC, we establish SecurityGroups and a private Route53 hosted zone.  We can freely create hostnames that are either exposed to the public Internet or available only within the cluster.
+Huxley starts with the CloudFormation template of a CoreOS cluster as the base.  This template is a set of EC2 instances that is already an impressive platform, but panda-cluster takes it further.  We install the cluster in an AWS Virtual Private Cloud (VPC), which gives us a lot of power. Using the VPC, we establish SecurityGroups and a private Route53 hosted zone.  We can freely create hostnames that are either exposed to the public Internet or available only within the cluster.
 
 You shouldn't think of this as cluster of 3 (or more) EC2 instances.  The above addressing allows us to setup a logical cluster of perhaps dozens of Docker containers.  And because we have both public and private cluster domains, you can securely create arbitrary network toplogies with your containers.  
 
@@ -21,7 +14,7 @@ Each cluster comes equipped with servers that act as your agents within the clus
 ### The Hook Server
 The hook-server (short for git webhook) is the cluster-level git repository for your code.  This serves two purposes.
 
-- We use the repo to store a githook.  This is a deployment script that gets triggered when we `git push` to the hook-server.  A sophisticated, multi-container app may be deployed by a single git command.  Githooks are built and placed using the tool [panda-hook][1], since they are not normally transfered with git commands.
+- We use the repo to store a githook.  This is a deployment script that gets triggered when we `git push` to the hook-server.  A sophisticated, multi-container app may be deployed by a single git command.  Githooks are built and placed using the tool [panda-hook][2], since they are not normally transfered with git commands.
 
 - Services may pull from this repo when they deploy.  This is especially important for private repositories.  Services don't need special credentials, making them more interchangeable.  Your private repo is securely exposed to the whole cluster, but not the Internet.
 
@@ -30,7 +23,8 @@ The kick-server (short for sidekick) is your proxy on the cluster.  It's a a Nod
 
 In the current iteration, the kick-server is used by services to alter either public or private DNS records.  However, as the feature-set of Huxley clusters grow, the kick-server can accept requests for other actions.  
 
-Please see the [panda-kick project][2] to see the kick-server's codebase.
+Please see the [panda-kick project][3] to see the kick-server's codebase.
 
-[1]:https://github.com/pandastrike/panda-hook
-[2]:https://github.com/pandastrike/panda-kick
+[1]:https://github.com/pandastrike/huxley/wiki/CAM-Model
+[2]:https://github.com/pandastrike/panda-hook
+[3]:https://github.com/pandastrike/panda-kick
