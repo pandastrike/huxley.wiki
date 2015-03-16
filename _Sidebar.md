@@ -17,11 +17,11 @@
 
 
 [1]:https://github.com/pandastrike/huxley/wiki
-[2]:https://github.com/pandastrike/huxley/wiki/Huxley-API
-[3]:https://github.com/pandastrike/huxley/wiki/Huxley-CLI
+[2]:https://github.com/pandastrike/huxley/wiki/Huxley-API-Guide
+[3]:https://github.com/pandastrike/huxley/wiki/Huxley-CLI-Guide
 [4]:https://github.com/pandastrike/huxley/wiki/CAM-Model
 [5]:https://github.com/pandastrike/huxley/wiki/Cluster-Architecture
 [6]:https://github.com/pandastrike/huxley/wiki/Huxley-Mixins
 [7]:https://github.com/pandastrike/huxley/wiki/Launch-Descriptions
-[8]:https://github.com/pandastrike/huxley/wiki/AWS-Console
-[9]:https://github.com/pandastrike/huxley/wiki/SSH-Keys
+[8]:https://github.com/pandastrike/huxley/wiki/AWS-Console-Troubleshooting
+[9]:https://github.com/pandastrike/huxley/wiki/SSH-Keys-Troubleshooting
