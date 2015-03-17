@@ -4,11 +4,6 @@
  - [Huxley API][2]
  - [Huxley CLI][3]
 
-### Approach
- - [CAM Model][4]
- - [Huxley Mixins][6]
- - [Launch Descriptions][7]
-
 ### [CLI User Manual][8]
  - [app][9]
  - [cluster][10]
@@ -16,6 +11,11 @@
  - [mixin][12]
  - [profile][13]
  - [remote][14]
+
+### Approach
+ - [CAM Model][4]
+ - [Huxley Mixins][6]
+ - [Launch Descriptions][7]
 
 ### [Cluster Architecture][5]
  - Kick Server
