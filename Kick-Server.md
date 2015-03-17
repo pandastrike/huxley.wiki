@@ -1,4 +1,4 @@
-# Kick Server
+## Description
 
 The kick server (short for sidekick) is your proxy on the cluster. It's a a Node server with your cloud platform credentials, and it's an integral part of what makes a Huxley cluster special. Without having to store your information in every service, you can automate their access to authenticated requests to your cloud provider. Services may make simple HTTP requests into the kick server and request an action. You'll never have to fuss with the AWS Console to get your services setup.
 
