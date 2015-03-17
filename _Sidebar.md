@@ -6,17 +6,20 @@
 
 ### Approach
  - [CAM Model][4]
- - [Cluster Architecture][5]
  - [Huxley Mixins][6]
  - [Launch Descriptions][7]
 
-### [User Manual][8]
+### [CLI User Manual][8]
  - [app][9]
  - [cluster][10]
  - [init][11]
  - [mixin][12]
  - [profile][13]
  - [remote][14]
+
+### [Cluster Architecture][5]
+ - Kick Server
+ - Hook Server
 
 ### Troubleshooting
  - [AWS Console][15]
