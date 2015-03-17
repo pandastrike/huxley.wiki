@@ -10,9 +10,17 @@
  - [Huxley Mixins][6]
  - [Launch Descriptions][7]
 
+### [User Manual][8]
+ - [app][9]
+ - [cluster][10]
+ - [init][11]
+ - [mixin][12]
+ - [profile][13]
+ - [remote][14]
+
 ### Troubleshooting
- - [AWS Console][8]
- - [SSH Keys][9]
+ - [AWS Console][15]
+ - [SSH Keys][16]
 
 
 
@@ -23,5 +31,5 @@
 [5]:https://github.com/pandastrike/huxley/wiki/Cluster-Architecture
 [6]:https://github.com/pandastrike/huxley/wiki/Huxley-Mixins
 [7]:https://github.com/pandastrike/huxley/wiki/Launch-Descriptions
-[8]:https://github.com/pandastrike/huxley/wiki/AWS-Console-Troubleshooting
-[9]:https://github.com/pandastrike/huxley/wiki/SSH-Key-Troubleshooting
+[15]:https://github.com/pandastrike/huxley/wiki/AWS-Console-Troubleshooting
+[16]:https://github.com/pandastrike/huxley/wiki/SSH-Key-Troubleshooting
