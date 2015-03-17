@@ -18,7 +18,7 @@
  - [Launch Descriptions][7]
 
 ### [Cluster Architecture][5]
- - Kick Server
+ - [Kick Server][kick]
  - Hook Server
 
 ### Troubleshooting
@@ -43,3 +43,4 @@
 [14]:https://github.com/pandastrike/huxley/wiki/remote
 [15]:https://github.com/pandastrike/huxley/wiki/AWS-Console-Troubleshooting
 [16]:https://github.com/pandastrike/huxley/wiki/SSH-Key-Troubleshooting
+[kick]:https://github.com/pandastrike/huxley/wiki/Kick-Server
