@@ -15,7 +15,7 @@ The Huxley core team are developers from [Panda Strike][1].  We're a shop that s
 If you'd like to know what gets constructed when you build a Huxley cluster, check out information on [cluster architecture][2].
 
 ### What Makes Huxley Special?
-We started this project because we see that deployment for the modern Web needs a new model, a new way of thinking about the problem.  To learn more, checkout documentation [Huxley's approach to deployment][3].
+We started this project because we see that deployment for the modern Web needs a new model, a new way of thinking about the problem.  To learn more, checkout [Huxley's approach to deployment][3].
 
 ### TL;DR - Show Me Something That Works!
 If you want to get your hands dirty, there is this [*Hello World Example*][4] that shows off how everything works in practice.
