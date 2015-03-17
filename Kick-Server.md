@@ -26,7 +26,7 @@ Where
 - `<hostname>` is the hostname to be set up
 - `<ip_address>` is the IP address of the host
 - `<port>` is the port (only used for `SRV` records)
-- `<type>` is the record type usually `A`, sometimes `SRV`
+- `<type>` is the record type – usually `A`, sometimes `SRV`
 
 ### Retrieving a domain name and status
 
