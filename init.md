@@ -4,7 +4,7 @@ The init function will get generate the foundational huxley.yaml and launch dire
 `huxley init` should be run in the root directory of your repo.
 
 ```shell
-huxley init
+/projects/vanilla/ $ huxley init
 ```
 
 ## Scaffolding
