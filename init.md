@@ -1,5 +1,8 @@
-## Installation
-The CLI tool is a globally installed npm package that yields a symlinked executable.
+## Init
+The init function will get generate the foundational huxley.yaml and launch directories, allowing you to start using Huxley.
+
+`huxley init` should be run in the root directory of your repo.
+
 ```shell
 huxley init
 ```
