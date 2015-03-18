@@ -15,9 +15,9 @@ app_name: "vanilla"
 
 This command will also generate a launch folder in the repo root: `/home/vanilla/launch/`, where any future [mixins][2] will be stored.  For example, running `huxley mixin node`, and naming your Node.js service "foobar" will create `home/vanilla/launch/foobar/...`.
 
-The end result of your directory should be similar to:
+
+The end result of your directory should be similar to (not including non-generated content):
 ```
-.
 +-- vanilla
 |   +-- huxley.yaml
 |   +-- launch
