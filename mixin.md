@@ -3,7 +3,7 @@ Huxley provides mixins, which is simply a templatized launch description. A laun
 
 You add mixins to your application repo, fill out configuration details via a prompt (upon mixin creation), and instantiate the templates in the process in the deployment (after the git push). 
 
-Mixins supported will include Node.js, Redis, ElasticSearch, and MongoDB.
+Mixins supported will include Node.js, Redis, ElasticSearch, and Kibana.
 
 `huxley mixin [mixin name]` should be run in the root directory of your repo.  
 
@@ -44,7 +44,7 @@ The interview will ask three configuration questions:
 
 #### Redis
 #### ElasticSearch
-#### MongoDB
+#### Kibana
 
 For example, running `huxley mixin node`, and naming your Node.js service "foobar" will create `home/vanilla/launch/foobar/...`.
 
