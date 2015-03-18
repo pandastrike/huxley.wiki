@@ -22,7 +22,6 @@ Node example:
 What is the service name? (vanilla) foobar
 On what port is the service listening? (3010) 3090
 What is the application start command? (npm start)
-
 ```
 
 Many, but not all, configuration options will usually be stored in the mixin's yaml file:
@@ -39,9 +38,9 @@ Running mixin will create a folder in the launch directory of repo root director
 
 #### Node.js
 The interview will ask three configuration questions:
-- service_name: the name for this mixin
-- port: the external port of exposure, defaulted to 3010
-- start_command: the command to run the server, defaulted to `npm start`
+- `service_name`: the name for this mixin
+- `port`: the external port of exposure, defaulted to 3010
+- `start_command`: the command to run the server, defaulted to `npm start`
 
 #### Redis
 #### ElasticSearch
