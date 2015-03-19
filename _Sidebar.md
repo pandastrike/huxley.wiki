@@ -5,10 +5,10 @@
  - [Huxley CLI][3]
 
 ### [CLI User Manual][8]
- - [app][9]
  - [cluster][10]
  - [init][11]
  - [mixin][12]
+ - [pending][pending]
  - [profile][13]
  - [remote][14]
 
@@ -44,3 +44,4 @@
 [15]:https://github.com/pandastrike/huxley/wiki/AWS-Console-Troubleshooting
 [16]:https://github.com/pandastrike/huxley/wiki/SSH-Key-Troubleshooting
 [kick]:https://github.com/pandastrike/huxley/wiki/Kick-Server
+[pending]:https://github.com/pandastrike/huxley/wiki/pending
