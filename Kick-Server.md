@@ -88,7 +88,7 @@ curl -XDELETE kick.<cluster_name>.cluster:2000/record/<hostname>
 
 ### Examples
 
-**request.sh**
+**CREATE Request**
 ```bash
 curl -XPOST kick.fearless-panda.cluster:2000/records -d '{
 "hostname": "test.fearless-panda.pandastrike.com",
@@ -98,12 +98,12 @@ curl -XPOST kick.fearless-panda.cluster:2000/records -d '{
 -H 'Content-Type: application/vnd.kick.record+json'
 ```
 
-**GET request**
+**GET Request**
 ```
 curl kick.fearless-panda.cluster:2000/record/test.fearless-panda.pandastrike.com
 ```
 
-**response.json**
+**GET Response**
 ```
 { zone_id: '/hostedzone/Z1DKLFJ31234',
   hostname: 'test.fearless-panda.pandastrike.com',
