@@ -100,7 +100,7 @@ curl -XPOST kick.fearless-panda.cluster:2000/records -d '{
 
 **GET request**
 ```
-curl kick.donuts.cluster:2000/record/test.donuts.pandastrike.com
+curl kick.fearless-panda.cluster:2000/record/test.fearless-panda.pandastrike.com
 ```
 
 **response.json**
