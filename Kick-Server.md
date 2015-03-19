@@ -8,8 +8,19 @@ The kick server (short for sidekick) is your proxy on the cluster. It's a a Node
 
 The API follows the standard REST design as closely as possible.
 
-For POST and PUT requests, the server expects a JSON payload with a `Content-Type` of `application/vnd.kick.record+json`. A GET requests yields a JSON payload with the same mime type.
+For POST and PUT requests, the server expects a JSON payload with a `Content-Type` of `application/vnd.kick.record+json`. A GET requests yields a JSON payload with the same mime type.  
 
+You are not required to make a kick server request from inside a service.  In fact, for testing purposes, you can simply hit the kick server with a simple `curl` request.  Here is a simple bash script that will set a record in the DNS and then poll until it has been synchronized.
+
+### Request Data Schema:
+```cson
+required: ["hostname", "ip_address", "type"]
+  properties:
+    hostname: type: "string"
+    ip_address: type: "string"
+    port: type: "integer"
+    type: type: "string"
+```
 ### Creating a domain name
 
 ```bash
@@ -20,7 +31,6 @@ curl -XPOST kick.<cluster_name>.cluster:2000/records -d '{
 "type": "<type>"}'
 -H 'Content-Type: application/vnd.kick.record+json'
 ```
-
 Where
 
 - `<hostname>` is the hostname to be set up
@@ -65,7 +75,7 @@ curl -XPUT kick.<cluster_name>.cluster:2000/record/<hostname> -d '{
 "hostname": "<new_hostname>",
 "ip_address": "<ip_address>",
 "port": <port>,
-"type": "<type>"}'
+"type": "<type>"}' \
 -H 'Content-Type: application/vnd.kick.record+json'
 ```
 
@@ -73,6 +83,32 @@ curl -XPUT kick.<cluster_name>.cluster:2000/record/<hostname> -d '{
 
 ```bash
 curl -XDELETE kick.<cluster_name>.cluster:2000/record/<hostname>
+```
+
+
+### Examples
+
+**request.sh**
+```bash
+curl -XPOST kick.fearless-panda.cluster:2000/records -d '{
+"hostname": "test.fearless-panda.pandastrike.com",
+"ip_address": "128.0.0.1",
+"port": 3333,
+"type": "A"}' \
+-H 'Content-Type: application/vnd.kick.record+json'
+```
+
+**GET request**
+```
+curl kick.donuts.cluster:2000/record/test.donuts.pandastrike.com
+```
+
+**response.json**
+```
+{ zone_id: '/hostedzone/Z1DKLFJ31234',
+  hostname: 'test.fearless-panda.pandastrike.com',
+  type: 'A',
+  ip_address: '128.0.0.1' }
 ```
 
 [kick]: https://github.com/pandastrike/panda-kick
