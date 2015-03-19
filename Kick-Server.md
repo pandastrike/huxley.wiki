@@ -16,7 +16,7 @@ For POST and PUT requests, the server expects a JSON payload with a `Content-Typ
 curl -XPOST kick.<cluster_name>.cluster:2000/records -d '{
 "hostname": "<hostname>",
 "ip_address": "<ip_address>",
-"port": "<port>",
+"port": <port>,
 "type": "<type>"}'
 -H 'Content-Type: application/vnd.kick.record+json'
 ```
@@ -64,7 +64,7 @@ done
 curl -XPUT kick.<cluster_name>.cluster:2000/record/<hostname> -d '{
 "hostname": "<new_hostname>",
 "ip_address": "<ip_address>",
-"port": "<port>",
+"port": <port>,
 "type": "<type>"}'
 -H 'Content-Type: application/vnd.kick.record+json'
 ```
