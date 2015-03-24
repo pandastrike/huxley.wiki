@@ -85,6 +85,31 @@ curl -XPUT kick.<cluster_name>.cluster:2000/record/<hostname> -d '{
 curl -XDELETE kick.<cluster_name>.cluster:2000/record/<hostname>
 ```
 
+### Posting a status update
+
+This allows services to share their current status information.
+
+```bash
+curl -XPOST kick.<cluster_name>.cluster:2000/status-d '{
+"service": "test-service", 
+"application_id": "<app_id>",
+"deployment_id": "<deploy_id>",
+"status":"starting",
+"detail": "<optional, object or string>"
+}' \
+-H 'Content-Type: application/vnd.kick.status+json' 
+```
+
+This information will be forwarded to the responsible Huxley API server.
+
+**IMPORTANT**: The `status` field should be one of the following:
+
+- `starting`
+- `running`
+- `failed`
+- `shutting_down`
+- `stopped`
+
 
 ### Examples
 
