@@ -1,4 +1,4 @@
-## Huxley: Deployment for the Modern Web
+## Huxley: Deployment Automation for the Modern Web
 ---
 > Warning: This is an experimental project under heavy development. It's awesome and becoming even more so, but it is a work in progress.
 
