@@ -1,47 +1,51 @@
-### [Home][1]
+### [Home][home]
 
 ### Setup Guides
- - [Huxley API][2]
- - [Huxley CLI][3]
+ - [Huxley API][setup-api]
+ - [Huxley CLI][setup-cli]
 
-### [CLI User Manual][8]
- - [cluster][10]
- - [init][11]
- - [mixin][12]
- - [pending][pending]
- - [profile][13]
- - [remote][14]
+### [CLI User Manual][cli-user-manula]
+ - [cluster][cli-cluster]
+ - [init][cli-init]
+ - [mixin][cli-mixin]
+ - [pending][cli-pending]
+ - [profile][cli-profile]
+ - [remote][cli-remote]
 
 ### Approach
- - [CAM Model][4]
- - [Huxley Mixins][6]
- - [Launch Descriptions][7]
+ - [CAM Model][cam-model]
+ - [Huxley Mixins][mixin-model]
+ - [Launch Descriptions][launch-description-model]
 
-### [Cluster Architecture][5]
- - [Kick Server][kick]
+### [Cluster Architecture][cluster-architecture]
+ - [Kick Server][kick-server]
  - Hook Server
 
 ### Troubleshooting
- - [AWS Console][15]
- - [SSH Keys][16]
+ - [AWS Console][trouble-aws-console]
+ - [SSH Keys][trouble-ssh-key]
 
 
+[home]:https://github.com/pandastrike/huxley/wiki
 
-[1]:https://github.com/pandastrike/huxley/wiki
-[2]:https://github.com/pandastrike/huxley/wiki/Huxley-API-Guide
-[3]:https://github.com/pandastrike/huxley/wiki/Huxley-CLI-Guide
-[4]:https://github.com/pandastrike/huxley/wiki/CAM-Model
-[5]:https://github.com/pandastrike/huxley/wiki/Cluster-Architecture
-[6]:https://github.com/pandastrike/huxley/wiki/Huxley-Mixins
-[7]:https://github.com/pandastrike/huxley/wiki/Launch-Descriptions
-[8]:https://github.com/pandastrike/huxley/wiki/User-Manual
-[9]:https://github.com/pandastrike/huxley/wiki/app
-[10]:https://github.com/pandastrike/huxley/wiki/cluster
-[11]:https://github.com/pandastrike/huxley/wiki/init
-[12]:https://github.com/pandastrike/huxley/wiki/mixin
-[13]:https://github.com/pandastrike/huxley/wiki/profile
-[14]:https://github.com/pandastrike/huxley/wiki/remote
-[15]:https://github.com/pandastrike/huxley/wiki/AWS-Console-Troubleshooting
-[16]:https://github.com/pandastrike/huxley/wiki/SSH-Key-Troubleshooting
-[kick]:https://github.com/pandastrike/huxley/wiki/Kick-Server
-[pending]:https://github.com/pandastrike/huxley/wiki/pending
+[setup-api]:https://github.com/pandastrike/huxley/wiki/Huxley-API-Guide
+[setup-cli]:https://github.com/pandastrike/huxley/wiki/Huxley-CLI-Guide
+
+[cli-user-manual]:https://github.com/pandastrike/huxley/wiki/User-Manual
+[cli-cluster]:https://github.com/pandastrike/huxley/wiki/cluster
+[cli-init]:https://github.com/pandastrike/huxley/wiki/init
+[cli-mixin]:https://github.com/pandastrike/huxley/wiki/mixin
+[cli-profile]:https://github.com/pandastrike/huxley/wiki/profile
+[cli-remote]:https://github.com/pandastrike/huxley/wiki/remote
+[cli-pending]:https://github.com/pandastrike/huxley/wiki/pending
+
+[cam-model]:https://github.com/pandastrike/huxley/wiki/CAM-Model
+[mixin-model]:https://github.com/pandastrike/huxley/wiki/Huxley-Mixins
+[launch-description-model]:https://github.com/pandastrike/huxley/wiki/Launch-Descriptions
+
+[cluster-architecture]:https://github.com/pandastrike/huxley/wiki/Cluster-Architecture
+[kick-server]:https://github.com/pandastrike/huxley/wiki/Kick-Server
+
+[trouble-aws-console]:https://github.com/pandastrike/huxley/wiki/AWS-Console-Troubleshooting
+[trouble-ssh-key]:https://github.com/pandastrike/huxley/wiki/SSH-Key-Troubleshooting
+
