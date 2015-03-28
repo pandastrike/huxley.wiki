@@ -19,7 +19,7 @@ npm install
 nohup npm start > huxley.log &
 ```
 
-> **NOTE**: From alpha-03 onwards, the Huxley server requires [Redis][redis]. You can either install it on the same machine that is going to run the server, or you can use [Docker][docker]. For instructions on the former, refer to your Linux distribution's package manager manual. For instructions on the latter, please see the section [Using Docker][#using_docker], below.
+> **NOTE**: From alpha-03 onwards, the Huxley server requires [Redis][redis]. You can either install it on the same machine that is going to run the server, or you can use [Docker][docker]. For instructions on the former, refer to your Linux distribution's package manager manual. For instructions on the latter, please see the section [Using Docker](#using-docker), below.
 
 With the SSH Agent running, the server will generate its own master SSH key pair and add it to the agent's identity.  This will grant it access to every cluster it creates.
 
