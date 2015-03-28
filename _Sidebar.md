@@ -4,7 +4,7 @@
  - [Huxley API][setup-api]
  - [Huxley CLI][setup-cli]
 
-### [CLI User Manual][cli-user-manula]
+### [CLI User Manual][cli-user-manual]
  - [cluster][cli-cluster]
  - [init][cli-init]
  - [mixin][cli-mixin]
