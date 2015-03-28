@@ -4,6 +4,8 @@
  - [Huxley API][setup-api]
  - [Huxley CLI][setup-cli]
 
+### [Example Deployments][example-deployments]
+
 ### [CLI User Manual][cli-user-manual]
  - [cluster][cli-cluster]
  - [init][cli-init]
@@ -30,6 +32,8 @@
 
 [setup-api]:https://github.com/pandastrike/huxley/wiki/Huxley-API-Guide
 [setup-cli]:https://github.com/pandastrike/huxley/wiki/Huxley-CLI-Guide
+
+[example-deployments]::https://github.com/pandastrike/huxley/wiki/Example-Deployments
 
 [cli-user-manual]:https://github.com/pandastrike/huxley/wiki/User-Manual
 [cli-cluster]:https://github.com/pandastrike/huxley/wiki/cluster
