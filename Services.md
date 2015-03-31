@@ -10,7 +10,5 @@ Each time you deploy your app to the hook server, Huxley will automatically re-b
 
 ### TODO
 
-I've sort of just brain dumped everything I know about services.
-
 - @PandaPup: review for accuracy
 - What else should go in here?
