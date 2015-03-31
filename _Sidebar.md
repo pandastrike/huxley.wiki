@@ -22,6 +22,7 @@
 ### [Cluster Architecture][cluster-architecture]
  - [Kick Server][kick-server]
  - Hook Server
+ - [Services][services]
 
 ### Troubleshooting
  - [AWS Console][trouble-aws-console]
@@ -49,7 +50,7 @@
 
 [cluster-architecture]:https://github.com/pandastrike/huxley/wiki/Cluster-Architecture
 [kick-server]:https://github.com/pandastrike/huxley/wiki/Kick-Server
+[services]:https://github.com/pandastrike/huxley/wiki/Services
 
 [trouble-aws-console]:https://github.com/pandastrike/huxley/wiki/AWS-Console-Troubleshooting
 [trouble-ssh-key]:https://github.com/pandastrike/huxley/wiki/SSH-Key-Troubleshooting
-
