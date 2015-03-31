@@ -76,6 +76,8 @@ Now, let's build the image for the Huxley API server:
 cd <path/to/huxley>/huxley-api && docker build -t <yourname>/huxley-api .
 ```
 
+If everything went well, your containers are now ready for action. If you received any errors, review modifications you might have made to the `Dockerfile`s. If your build failed even though you have used an unmodified `Dockerfile`, please [send us an issue][issues], including the `Dockerfile` that failed, and the entire output for the `docker build` command, and we'll try our best to fix it.
+
 ### Running the containers
 
 Once you have the required images, we can start our containers. First, let's start Redis:
@@ -102,3 +104,4 @@ Congratulations! Your Huxley server is now up and running!
 [docker]: http://docker.com
 [docker-install]: https://docs.docker.com/installation/
 [huxley]: https://github.com/pandastrike/huxley
+[issues]: https://github.com/pandastrike/huxley/issues
