@@ -56,7 +56,7 @@ Now, the Huxley API itself:
 docker pull pandastrike/huxley-api
 ```
 
-That's it! You can skip to [Running the Container](#running-the-containers), below.
+That's it! You can skip to [Running the Containers](#running-the-containers), below.
 
 #### 2. Building Docker images
 
