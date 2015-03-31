@@ -27,33 +27,66 @@ By default, the API server responds to HTTP requests on port 8080.  You can edit
 
 Wherever you end up running the API server, you'll have to point your CLI tool at it.  So remember the server's URL and share it with your team.
 
-### Using Docker
+## Using Docker
 
 Instead of manually installing and running the server, you can also install it using [Docker][docker]. Not only does this simplify the installation process tremendously, but you will also benefit from enhanced security gained by running the server in an isolated container. 
 
 You will need to install Docker on the machine that will run the server first. If you do not already have it install, please refer to the [instructions on the Docker Website][docker-install].
 
-Again, if you are going to run alpha 03 or later, you will need Redis as well. We have already prepared a container for you that you can download by running
+### Obtaining the images
+
+Before we can run our containerized version of Huxley, we need to obtain a set of images. We can do this in one of two ways:
+
+1. [Download official images from Docker Hub](#1-downloading-images-from-docker-hub)
+2. [Build your own images](#2-building-docker-images)
+
+If you are new to Docker, we recommend the first method. The second method is for advanced users.
+
+#### 1. Downloading images from Docker Hub
+
+First, we need Redis, which is needed as a dependency.
 
 ```bash
 docker pull pandastrike/redis
 ```
 
-Once the image is downloaded, start the container using the following command:
-
-```bash
-docker run -d --name redis -p 6379:6379 pandastrike/redis
-```
-
-> **NOTE**: it is important that you do **NOT** change the name of the container, as we will use it below.
-
-Now, let's install the Huxley API itself. Again, we have already prepared an image for you:
+Now, the Huxley API itself:
 
 ```bash
 docker pull pandastrike/huxley-api
 ```
 
-Once it's finished downloading, use this command to run it:
+#### 2. Building Docker images
+
+If for any reason you cannot or do not want to run images pulled from the Docker Hub, you can build the required images yourself. The following steps assume that you have already cloned the [Huxley repository][huxley] to your own machine.
+
+First, let's build the image for the Redis container:
+
+```bash
+cd <path/to/huxley>/huxley-cli/templates/redis && docker build -t <yourname>/redis .
+```
+
+> **NOTE**: in the above command line, replace `<yourname>` with your own name, or your company's name. 
+
+Now, let's build the image for the Huxley API server:
+
+```bash
+cd <path/to/huxley>/huxley-api && docker build -t <yourname>/huxley-api .
+```
+
+### Running the containers
+
+Once you have the required images, we can start our containers. First, let's start Redis:
+
+> **NOTE**: If you built the images yourself, you must replace `pandastrike` with your own chosen name in the commands below.
+
+```bash
+docker run -d --name redis -p 6379:6379 pandastrike/redis
+```
+
+> **NOTE**: it is important that you do **NOT** change the name of the container (i.e. the `--name` parameter), as we will use it below.
+
+Now, because Huxley API needs to talk to the Redis container, we must link the two together using the following command:
 
 ```bash
 docker run -d --name huxley-api --link redis:redis -p 8080:8080 pandastrike/huxley-api
@@ -61,7 +94,9 @@ docker run -d --name huxley-api --link redis:redis -p 8080:8080 pandastrike/huxl
 
 Congratulations! Your Huxley server is now up and running!
 
+
 [redis]: http://redis.io
 [redis-dl]: http://redis.io/download
 [docker]: http://docker.com
 [docker-install]: https://docs.docker.com/installation/
+[huxley]: https://github.com/pandastrike/huxley
