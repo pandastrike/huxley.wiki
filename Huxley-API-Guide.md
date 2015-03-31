@@ -56,6 +56,8 @@ Now, the Huxley API itself:
 docker pull pandastrike/huxley-api
 ```
 
+That's it! You can skip to [Running the Container](#running-the-containers), below.
+
 #### 2. Building Docker images
 
 If for any reason you cannot or do not want to run images pulled from the Docker Hub, you can build the required images yourself. The following steps assume that you have already cloned the [Huxley repository][huxley] to your own machine.
