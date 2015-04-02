@@ -4,7 +4,11 @@
 
 ### Welcome!!  
 
-Huxley manages the deployment of your application. It launches your app as a set of mixins, allocating the needed resources from your Amazon Web Services account. With simple, human-readable configuration and just a few commands, your app is up and running. 
+Huxley consists of two parts:  
+1. There is a command-line interface (CLI) where you can enter simple commands.  
+2. There is a Huxley API server, which does the heavy lifting.  It wraps a number of component libraries and deals with elaborate configuration and state details.
+
+Together, these manage the deployment of your application. Huxley launches your app as a set of mixins, allocating the needed resources from your Amazon Web Services account. With simple, human-readable configuration and just a few commands, your app is up and running. 
 
 We've focused on providing both developers and operations professionals a graceful workflow. It is a tool that does the heavy lifting for you while staying out of your way. Huxley aims to be like a more powerful, personal Heroku.
 
