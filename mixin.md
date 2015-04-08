@@ -5,12 +5,12 @@ You add mixins to your application repo, fill out configuration details via a pr
 
 Mixins supported will include Node.js, Redis, ElasticSearch, and Kibana.
 
-`huxley mixin [mixin name]` should be run in the root directory of your repo.  
+`huxley mixin [command] [mixin name]` should be run in the root directory of your repo.  
 
 Note: You need to run [`huxley init`][2] in the root directory before you can create any mixins.
 
 ```shell
-[20:18:22]: /projects/vanilla/ $ huxley mixin node
+[20:18:22]: /projects/vanilla/ $ huxley mixin add node
 ```
 
 ## The Interviewer
@@ -18,7 +18,7 @@ The interview is a prompt that will allow for configuration, overriding any defa
 
 Node example:
 ```
-[20:19:29]: /tmp/vanilla $ huxley mixin node
+[20:19:29]: /tmp/vanilla $ huxley mixin add node
 What is the service name? (vanilla) foobar
 On what port is the service listening? (3010) 3090
 What is the application start command? (npm start)
@@ -34,7 +34,7 @@ start_command: npm start
 ```
 
 ## Scaffolding
-Running mixin will create a folder in the launch directory of repo root directory.  For example, if your repo path is `/home/vanilla/`, the folder generated for a mixin named "foobar" will be at `/home/vanilla/launch/foobar/`.
+Running mixin add will create a folder in the launch directory of repo root directory.  For example, if your repo path is `/home/vanilla/`, the folder generated for a mixin named "foobar" will be at `/home/vanilla/launch/foobar/`.
 
 #### Node.js
 The interview will ask three configuration questions:
