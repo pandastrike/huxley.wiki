@@ -10,7 +10,7 @@ Mixins supported will include Node.js, Redis, ElasticSearch, and Kibana.
 Note: You need to run [`huxley init`][2] in the root directory before you can create any mixins.
 
 ```shell
-[20:18:22]: /projects/vanilla/ $ huxley mixin add node
+/projects/vanilla/ $ huxley mixin add node
 ```
 
 ## The Interviewer
@@ -18,7 +18,7 @@ The interview is a prompt that will allow for configuration, overriding any defa
 
 Node example:
 ```
-[20:19:29]: /tmp/vanilla $ huxley mixin add node
+/projects/vanilla $ huxley mixin add node
 What is the service name? (vanilla) foobar
 On what port is the service listening? (3010) 3090
 What is the application start command? (npm start)
