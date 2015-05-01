@@ -20,6 +20,7 @@
  - [Launch Descriptions][launch-description-model]
 
 ### [Cluster Architecture][cluster-architecture]
+ - [Instances][instances]
  - [Kick Server][kick-server]
  - Hook Server
  - [Services][services]
@@ -49,6 +50,7 @@
 [launch-description-model]:https://github.com/pandastrike/huxley/wiki/Launch-Descriptions
 
 [cluster-architecture]:https://github.com/pandastrike/huxley/wiki/Cluster-Architecture
+[instances]:https://github.com/pandastrike/huxley/wiki/Instances
 [kick-server]:https://github.com/pandastrike/huxley/wiki/Kick-Server
 [services]:https://github.com/pandastrike/huxley/wiki/Services
 
