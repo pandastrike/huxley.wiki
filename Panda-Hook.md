@@ -6,7 +6,7 @@ This guide aims to document and specify the API of PandaHook when used as a Node
 ## create (options)
 This function creates a "bare" repository on the hook-server.  The repository consists solely of what is usually within the `.git` folder of a regular repository.  This function also creates a git alias for the remote repository under the name "hook".
 
-### options - [See Schema][create]  -- Needs Updating
+#### options - [See Schema][create]  -- Needs Updating
 
 ## destroy (options)
 This function is the converse of `create`.  It deletes the bare repository bearing the specified name, as well as its standard-repo copy, if present.  This function also removes the git alias "hook".
