@@ -28,7 +28,7 @@ This function is the converse of `push`.  It removes the specified githook scrip
 [push]:https://github.com/pandastrike/panda-hook/blob/master/schema/push.json
 [rm]:https://github.com/pandastrike/panda-hook/blob/master/schema/rm.json
 
-<br><br><br><br>
+<br><br>
 ## Comparison to GitReceive:
 Let's start by discussing why people have gone through the trouble of building tools like [GitReceive](https://github.com/progrium/gitreceive) and panda-hook.  Githooks are a really cool technology, and while we are most interested in their potential for continuous intergration, they can be used in many ways. The problem is that they can be a little cumbersome to maintain, which is ironic since git has transformed how developers approach source code management.  
 
