@@ -19,6 +19,10 @@
  - [Huxley Mixins][mixin-model]
  - [Launch Descriptions][launch-description-model]
 
+
+### Huxley API Architecture
+ - [Panda-Cluster][panda-cluster]
+
 ### [Cluster Architecture][cluster-architecture]
  - [Instances][instances]
  - [Kick Server][kick-server]
@@ -48,6 +52,8 @@
 [cam-model]:https://github.com/pandastrike/huxley/wiki/CAM-Model
 [mixin-model]:https://github.com/pandastrike/huxley/wiki/Huxley-Mixins
 [launch-description-model]:https://github.com/pandastrike/huxley/wiki/Launch-Descriptions
+
+[panda-cluster]:https://github.com/pandastrike/huxley/wiki/Panda-Cluster
 
 [cluster-architecture]:https://github.com/pandastrike/huxley/wiki/Cluster-Architecture
 [instances]:https://github.com/pandastrike/huxley/wiki/Instances
