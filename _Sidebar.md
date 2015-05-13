@@ -22,6 +22,7 @@
 
 ### Huxley API Architecture
  - [Panda-Cluster][panda-cluster]
+ - [Panda-Hook][panda-hook]
 
 ### [Cluster Architecture][cluster-architecture]
  - [Instances][instances]
@@ -54,6 +55,7 @@
 [launch-description-model]:https://github.com/pandastrike/huxley/wiki/Launch-Descriptions
 
 [panda-cluster]:https://github.com/pandastrike/huxley/wiki/Panda-Cluster
+[panda-hook]:https://github.com/pandastrike/huxley/wiki/Panda-Hook
 
 [cluster-architecture]:https://github.com/pandastrike/huxley/wiki/Cluster-Architecture
 [instances]:https://github.com/pandastrike/huxley/wiki/Instances
