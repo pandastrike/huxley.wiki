@@ -92,9 +92,9 @@ What follows is a comparison of the two tools.  In general panda-hook aims to be
 <tr>
   <td class=title> Githook Script Generation </td>
   <td>
-    This feature needs to be built out some more, but panda-hook is intended to support basic generation.  It abstracts some of the more common things you'd do with a githook (example: restart a service). <br><br>
+    panda-hook supports flexible "templates".  For Huxley, we've written a CoffeeScript program that serves as a template for deploying N CoreOS services.  The script accepts configuration data and is flexible enough to apply it properly. <br><br>
 
-    Because different projects will have different needs, we establish the concept of "modules" to package these needs.  For example, the "restart" command of the "coreos" module invokes `fleetctl` in its script. <br><br>
+    Because different projects will have different needs, the "template" code must be written for new environments and/or undergo further generalization. <br><br>
 
     We are likely to focus on CoreOS for the immediate future, but this is a potential platform for community involvement depending on the sophistication of the generator.
   </td>
