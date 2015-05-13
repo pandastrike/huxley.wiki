@@ -30,9 +30,9 @@ This function is the converse of `push`.  It removes the specified githook scrip
 
 <br><br>
 ## Comparison to GitReceive:
-Let's start by discussing why people have gone through the trouble of building tools like [GitReceive](https://github.com/progrium/gitreceive) and panda-hook.  Githooks are a really cool technology, and while we are most interested in their potential for continuous intergration, they can be used in many ways. The problem is that they can be a little cumbersome to maintain, which is ironic since git has transformed how developers approach source code management.  
+Let's start by discussing why people have gone through the trouble of building tools like [GitReceive](https://github.com/progrium/gitreceive) and panda-hook.  Githooks are a really cool technology, and while we are most interested in their potential for continuous intergration, they can be used in many ways. The problem is that they can be a little cumbersome to maintain, which is ironic given that git has transformed how developers approach source code management.  
 
-Git's philosophy is built on the idea of distributed development, so its design emphasizes the "pull" action.  That is, if you wish to incorporate someone's code, you "pull" from their open repository.  This design paradigm is a break from using a centralized, authoritative repo strictly monitored by the Powers-That-Be.  If you consider that design decision, the following description of the problem panda-hook and GitReceive try to solve becomes clear.
+Git's philosophy is built on the idea of distributed development, so its design emphasizes the "pull" action.  That is, if you wish to incorporate someone's code, you "pull" from their open repository.  This design paradigm is a break from using a centralized repo strictly monitored by the Powers-That-Be.  If you consider that design decision, the problem panda-hook and GitReceive try to solve becomes clear.
 
 ### The Problem
 Inside a git repository, git maintains your local working tree, a subdirectory of every file that you see if you were to `ls` your repo.  But there's more... Git maintains "meta-data" on your project.  We know git maintains the repo version history, but this all happens out of sight.  Version history is tucked away in the hidden `.git` directory.
